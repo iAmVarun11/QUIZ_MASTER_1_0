@@ -1,0 +1,275 @@
+.ts-root {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #eaf3ff, #e9dfff);
+}
+
+.ts-main {
+  flex: 1;
+  margin-left: 260px;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+/* Top Bar */
+.ts-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ts-left {
+  flex: 1;
+}
+
+.ts-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 12px;
+  width: 320px;
+  border: 1px solid #ddd;
+}
+
+.ts-search input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  flex: 1;
+}
+
+.ts-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ts-icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.ts-icon:hover {
+  color: #2f80ff;
+}
+
+.ts-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ts-user img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ts-user h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ts-user span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Header */
+.ts-header {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ts-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.ts-filters {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 100px;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: #2f80ff;
+}
+
+.ts-add-btn {
+  background: #2f80ff;
+  color: white;
+  padding: 9px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ts-add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Table */
+.ts-table {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.ts-table-header {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 1.5fr;
+  font-weight: 600;
+  font-size: 13px;
+  color: #64748b;
+  padding: 12px 0;
+  border-bottom: 2px solid #e2e8f0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ts-row {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 1.5fr;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.2s;
+}
+
+.ts-row:hover {
+  background: #f8fafc;
+}
+
+.ts-row:last-child {
+  border-bottom: none;
+}
+
+.ts-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ts-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.ts-user-info span {
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.ts-row > span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.ts-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  padding: 6px 16px;
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.edit-btn:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+.remove-btn {
+  padding: 6px 16px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.remove-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.ts-empty {
+  padding: 40px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ts-table-header,
+  .ts-row {
+    grid-template-columns: 1.5fr 1.5fr 0.8fr 0.8fr 1.2fr;
+  }
+  
+  .ts-search {
+    width: 250px;
+  }
+}

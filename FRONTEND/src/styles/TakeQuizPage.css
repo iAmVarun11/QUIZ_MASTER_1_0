@@ -1,0 +1,163 @@
+.tq2-root {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(to bottom, #e4f1ff, #eaddff);
+}
+
+.tq2-content {
+  flex: 1;
+  padding: 30px 60px;
+  overflow-y: auto;
+}
+
+/* ========================= TOPBAR ========================= */
+.tq2-topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.tq2-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tq2-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.tq2-timer {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.tq2-timer-ring {
+  width: 80px;
+  height: 80px;
+}
+
+.tq2-bg {
+  fill: none;
+  stroke: #e6e6e6;
+  stroke-width: 3;
+}
+
+.tq2-progress {
+  fill: none;
+  stroke: #4c8aff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform-origin: center;
+  transform: rotate(-90deg);
+}
+
+.tq2-time {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.tq2-settings {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ========================= QUESTION ========================= */
+.tq2-qcount {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.tq2-question-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  font-size: 20px;
+  box-shadow: 0 4px 12px #00000010;
+  margin-bottom: 20px;
+}
+
+/* ========================= OPTIONS ========================= */
+.tq2-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tq2-option {
+  background: white;
+  padding: 16px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #d8d8ff;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 18px;
+}
+
+.tq2-option:hover {
+  background: #f4f4ff;
+}
+
+.tq2-option.active {
+  background: #4a82ff;
+  color: white;
+}
+
+/* ========================= BOTTOM NAVIGATION ========================= */
+.tq2-bottom {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tq2-prev,
+.tq2-next {
+  padding: 12px 26px;
+  border-radius: 12px;
+  border: none;
+  background: #3f82ff;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.tq2-prev:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+.tq2-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0ff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #4a82ff;
+  color: white;
+}

@@ -1,0 +1,146 @@
+/* FRONTEND/src/styles/PublicQuizDetailPage.css */
+.public-detail-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6fbff 0%, #fbf5ff 100%);
+  padding: 24px;
+}
+
+.detail-header {
+  max-width: 900px;
+  margin: 0 auto 32px;
+}
+
+.btn-back {
+  padding: 10px 16px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+.btn-back:hover {
+  background: #f8fafc;
+}
+
+.header-info {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.subject-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #eff6ff;
+  color: #1e88ff;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.header-info h1 {
+  margin: 0 0 12px 0;
+  font-size: 32px;
+  color: #1e293b;
+}
+
+.description {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+
+.quiz-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.questions-preview {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.questions-preview h2 {
+  font-size: 24px;
+  color: #1e293b;
+  margin: 0 0 24px 0;
+}
+
+.question-preview {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.question-number {
+  font-weight: 600;
+  color: #1e88ff;
+  font-size: 14px;
+}
+
+.question-points {
+  font-size: 13px;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.question-text {
+  font-size: 16px;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+  line-height: 1.6;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-preview {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.option-label {
+  font-weight: 600;
+  color: #64748b;
+  min-width: 24px;
+}
+
+.detail-footer {
+  max-width: 900px;
+  margin: 32px auto 0;
+  text-align: center;
+}
+
+.note {
+  color: #64748b;
+  font-size: 14px;
+  font-style: italic;
+}
